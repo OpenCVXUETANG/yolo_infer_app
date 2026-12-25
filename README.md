@@ -54,7 +54,7 @@ context->enqueueV2(buffers, stream, nullptr);
 其它保持不变！
 
 ### OpenCV学堂课程主页
-https://appetjpz4tj8166.h5.xet.pomoho.com/
+www.opencvxuetang.com
 
 ### OpenCV实验大师工具软件下载地址（OpenCV算子工作流设计软件）- 腾讯网盘
 https://share.weiyun.com/tgoxerG9
